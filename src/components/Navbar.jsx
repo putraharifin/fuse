@@ -86,7 +86,7 @@ function Navbar() {
 
         <div className="collapse navbar-collapse" id="menu" ref={menuRef}>
           <ul className="navbar-nav ms-auto align-items-lg-center gap-lg-1">
-            {menuItems.map((item, index) =>
+            {menuItems.map((item) =>
               item.children ? (
                 <li
                   key={item.key}
@@ -103,7 +103,6 @@ function Navbar() {
                       fontSize: "0.82rem",
                       whiteSpace: "nowrap",
                       padding: "0.5rem 0.55rem",
-                      color: pubOpen ? "#9ca3af" : undefined,
                     }}
                     onClick={(e) => {
                       e.preventDefault();
@@ -167,7 +166,7 @@ function Navbar() {
               ) : (
                 <li className="nav-item" key={item.key}>
                   <a
-                    className={`nav-link${index === 0 ? " active" : ""}`}
+                    className="nav-link"
                     href={item.href}
                     style={{
                       fontSize: "0.82rem",
