@@ -109,3 +109,66 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+
+
+
+.fuse-navbar .company-name {
+  font-size: 0.9rem;
+  line-height: 1.2;
+}
+
+.fuse-navbar .navbar-nav .nav-link {
+  font-size: 0.85rem;
+  padding: 0.45rem 0.6rem;
+  white-space: nowrap;
+}
+
+.fuse-dropdown {
+  position: relative;
+}
+
+.fuse-dropdown-panel {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 310px;
+  background-color: #ffffff;
+  border-top: 3px solid #ffc107;
+  border-bottom: 3px solid #ffc107;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+  padding: 0.4rem 0;
+  z-index: 1050;
+}
+
+.fuse-dropdown.is-open > .fuse-dropdown-panel {
+  display: block;
+}
+
+.fuse-dropdown-item {
+  display: block;
+  padding: 0.65rem 1.1rem;
+  font-size: 0.84rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #1f2937;
+  text-decoration: none;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.fuse-dropdown-item:hover {
+  background-color: #f8fafc;
+  color: #0d6efd;
+}
+
+@media (max-width: 991.98px) {
+  .fuse-dropdown-panel {
+    position: static;
+    min-width: 100%;
+    box-shadow: none;
+    margin-bottom: 0.5rem;
+  }
+}
+.fuse-pub-item:hover {
+  background-color: #f8fafc;
+}
